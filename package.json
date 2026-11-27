@@ -16,6 +16,13 @@
     "name": "Yarn Spinner Pty Ltd",
     "url": "https://yarnspinner.dev"
   },
+  "samples": [
+    {
+      "displayName": "Legacy Dialogue",
+      "description": "Migrated dialogue prefab and legacy sample presenters. Requires TextMesh Pro.",
+      "path": "Samples~/LegacyDialogue"
+    }
+  ],
   "hideInEditor": false,
   "type": "tool"
 }
